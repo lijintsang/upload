@@ -1,0 +1,12 @@
+# Dependencies (Ignores node_modules in all subdirectories including backend and frontend)
+node_modules/
+
+# OS generated files
+.DS_Store
+
+# Build Output
+dist/
+
+# Backend data directories (Optional: ignore uploaded files)
+backend/uploads/
+backend/files/
